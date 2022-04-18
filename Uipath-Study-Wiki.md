@@ -1,8 +1,8 @@
 ## 추천 글
-1. UIPath Advance 1_해쉬코드 [▶ 참고 1](https://wooaoe.tistory.com/61)
-3. UIPath Advance 2_연레포트 [▶ 참고 2](https://wooaoe.tistory.com/62)
-4. Linq 공부 사이트
-5. Regex 공부 사이트
+1. UIPath Advance 1_해쉬코드 [▶ 참고](https://wooaoe.tistory.com/61)
+3. UIPath Advance 2_연레포트 [▶ 참고](https://wooaoe.tistory.com/62)
+4. Linq 공부 사이트 [▶ 참고](https://linqsamples.com/linq-to-objects/)
+5. Regex 공부 사이트 [▶ 참고](https://regex101.com/)
 
 ## UiPath 개발 전 참고사항 
 - [App, Function, HowTo 폴더 작성 Rule](https://github.com/ParkWonBin/UIPath_study/issues/4#issue-1190489834)
