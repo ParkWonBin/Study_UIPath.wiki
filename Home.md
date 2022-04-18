@@ -5,10 +5,10 @@
 5. Regex 공부 사이트
 
 ## UiPath 개발 전 참고사항 
-- #4 
-- #6 
-- #7 
-- #9 
+- [App, Function, HowTo 폴더 작성 Rule](https://github.com/ParkWonBin/UIPath_study/issues/4#issue-1190489834)
+- [Window OS & File System참고사항](https://github.com/ParkWonBin/UIPath_study/issues/6#issue-1194579102) 
+- [MS Edge 자동화 관련 참고사항](https://github.com/ParkWonBin/UIPath_study/issues/7#issue-1194713171)
+- [Batch 파일을 사용한 자동화 tip](https://github.com/ParkWonBin/UIPath_study/issues/9#issue-1200007289)
 - [ ] 날짜, 숫자, 파일 정보 
 - [ ] String, Array 이해하기
 - [ ] DataTable 객체 이해하기 
